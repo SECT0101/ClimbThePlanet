@@ -1,0 +1,23 @@
+name: shellcheck
+
+on:
+  push:
+    branches: [ '**' ]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  shellcheck:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - name: ShellCheck payload
+        run: |
+          find library -name payload.sh -print0 | xargs -0 shellcheck -S warning -e SC2034,SC2155,SC2140
+      - name: Python syntax
+        run: |
+          find library tools -name '*.py' -print0 | xargs -0 python3 -m py_compile
+      - name: Every stage can be finished
+        run: python3 tools/test_stages.py
