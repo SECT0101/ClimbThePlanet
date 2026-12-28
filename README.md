@@ -4,6 +4,8 @@
 
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy_me_a_coffee-support-FFDD00?logo=buymeacoffee&logoColor=black)](https://www.buymeacoffee.com/sect0101)
 
+<p align="center"><img src="docs/hero.gif" width="720" alt="Climb the Planet in motion: the title, a swinging bridge, channel pads, smashing through hazards, the fight with Evil Twin, and the whole crew free"></p>
+
 Evil Twin has jammed the comms tower and locked up the team. Help **Tac-Pine** climb it, beat Evil Twin, and free **Sharky**, the **Turtle** and **NUTZ**. An original game with its own characters, levels, art and sounds. It never touches a radio.
 
 > **Version 1.0.0.** Three stages, a boss fight and an ending. All three stages were played on a real Pager in 0.4.1.
@@ -15,6 +17,15 @@ Evil Twin has jammed the comms tower and locked up the team. Help **Tac-Pine** c
 | Payload | Category | Description |
 |---|---|---|
 | [ClimbThePlanet](library/user/games/ClimbThePlanet) | user / games | Arcade climbing game: swinging bridges, falling packets, surges, deauther drones, channel hopping pads and a boss fight |
+
+## In action
+
+| | |
+|:---:|:---:|
+| ![Tac-Pine waits for the swinging cable bridge, rides it and jumps off on the other side](docs/bridge.gif)<br>Ride the swinging bridge | ![Tac-Pine jumps from pad to pad while the channel changes from 1 to 6 to 11](docs/channel-hop.gif)<br>Hop with the channels: 1, 6, 11 |
+| ![Tac-Pine picks up the shield and smashes through hazards while it lasts](docs/smash.gif)<br>Encrypted! Smash through | ![Tac-Pine dodges shock waves on the roof and hits Evil Twin three times when his guard drops](docs/boss.gif)<br>Evil Twin on the roof |
+
+Recorded on a PC straight from the game, at the game's own speed and ten pictures a second. The test player from `tools` has the buttons.
 
 ## Screenshots
 
